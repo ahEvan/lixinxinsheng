@@ -35,8 +35,8 @@
 - 上传图片支持 JPG / PNG / GIF / WebP 等常见格式，单张不超过 5 MB。
 
 ### 五、来源说明
-本知识库由阿皇Evan创建;
-前端设计仿照https://deepsleep.fun/mingde制作;
-内容来源于https://docs.qq.com/doc/DVkphWkV2YVdYSXdL#。感谢风儿学长整理，立信小饼干汇总;
-部分内容在该应用中已修正;
+- 本知识库由阿皇Evan创建;
+- 前端设计仿照 https://deepsleep.fun/mingde 制作;
+- 内容来源于https://docs.qq.com/doc/DVkphWkV2YVdYSXdL#。感谢风儿学长整理，立信小饼干汇总;
+- 部分内容在该应用中已修正;
 
